@@ -1,7 +1,7 @@
 // JavaScript does not comes with type sefty.
 
 //// JavaScript values come in different types.
-let name = 'shvnix'; // String
+let name = "shvnix"; // String
 let age = 18; // Number
 let isOnline = true; // Boolean
 let selectedItem = null; // Intentionally empty
@@ -18,4 +18,3 @@ console.log(typeof result); // Undefined
 // We can reassigned type of data to one to another
 name = 12;
 console.log(typeof name);
-

@@ -4,13 +4,13 @@
 let age = 20;
 console.log(age);
 
-/// here 'let' use to declare the variable 'age' is the name of the variable and 20 is the value of variable 
+/// here 'let' use to declare the variable 'age' is the name of the variable and 20 is the value of variable
 /// there's two type of to declare the variables 'let' and 'const'
 
 // let
-let name = 'amit'; //it can be reassigned
+let name = "amit"; //it can be reassigned
 console.log(name);
-name = 'sumit';
+name = "sumit";
 console.log(name);
 
 // const
