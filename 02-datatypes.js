@@ -7,13 +7,15 @@ let isOnline = true; // Boolean
 let selectedItem = null; // Intentionally empty
 let result; // Undefined
 
+// All datatypes -
 // We can inspect a value's type with typeof:
-console.log(typeof name);
-console.log(typeof age);
-console.log(typeof isOnline);
-console.log(typeof selectedItem);
-console.log(typeof result);
+console.log(typeof name); // String
+console.log(typeof age); // Number
+console.log(typeof isOnline); // Boolean
+console.log(typeof selectedItem); // Null
+console.log(typeof result); // Undefined
 
 // We can reassigned type of data to one to another
 name = 12;
 console.log(typeof name);
+
