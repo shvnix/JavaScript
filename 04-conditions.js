@@ -155,3 +155,19 @@ if (enteredPin === correctPin) {
   console.log("Incorrect PIN!");
 }
 
+// Design a login system:-
+/** 
+* Create a program that checks:
+- Username must be "shvnix".
+- Password must be "shvnix123".
+- If both are correct, print "Welcome!".
+- If either is incorrect, print an appropriate error. **/
+
+usrname = "shvnix";
+pass = "shvnix123";
+
+if (usrname === "shvnix" && pass === "shvnix123") {
+  console.log("Welcome!");
+} else {
+  console.log("invalid user and password!");
+}
