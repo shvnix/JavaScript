@@ -59,3 +59,19 @@ for ( sumNum = 1; sumNum <= 1000; sumNum++){
 sumNum % 2 === 0 && console.log(sumNum);
 }
 
+
+/**
+2. The while loop
+The while loop executes code as long as its condition remains true.
+Unlike a typical for loop, initialization and updating are written separately.
+
+*Syntax:
+
+initialization;
+
+while (condition) {
+    // Code to execute
+
+    // Update
+}
+**/
